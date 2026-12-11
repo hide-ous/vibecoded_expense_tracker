@@ -1,0 +1,16 @@
+{
+  "active_group_id": "intro-py",
+  "groups": {
+    "intro-py": {
+      "id": "intro-py",
+      "name": "intro_py",
+      "members": [
+        "Marta",
+        "Gaia",
+        "Francesco",
+        "Lucio"
+      ],
+      "expenses": []
+    }
+  }
+}
